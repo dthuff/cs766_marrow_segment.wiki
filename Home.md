@@ -1,4 +1,4 @@
-Development of a Quantitative Total Marrow Imaging (QTMI) tool for the automated segmentation of bone marrow in ^18^ F-FDG PET/CT scans.
+Development of a Quantitative Total Marrow Imaging (QTMI) tool for the automated segmentation of bone marrow in ^18^F-FDG PET/CT scans.
 
 
 This wiki will contain pages for the proposal, mid-point report, and final report for my semester project.
