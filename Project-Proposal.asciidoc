@@ -4,7 +4,7 @@ Oncology patients regularly undergo medical imaging procedures to stage their di
 
 The automated assessment of medical images is appealing for several reasons.  First, it can provide a level of objectivity above qualitative scan descriptions often provided by physicians or radiologists.  Additionally, reading medical images is a time consuming task, so automated analysis can increase the number of scans a single physician can analyze.  This is especially important in countries with developing healthcare infrastructure, where the ratio of patients to experienced physicians may be prohibitively high.
 
-Assessment of bone marrow involvement is important in several cancers which may originate there (myeloma, leukemia), or metastasize to the bone marrow (lymphoma).  Other non-cancer bone marrow disorders such as anemias may also benefit from automated bone marrow assessment.  Additionally, bone marrow is the site of white blood cell production, and so there is interest in characterizing bone marrow uptake as a biomarker indicative of a positive immune response in patients receiving therapies designed to stimulate their immune system.
+Assessment of bone marrow involvement is important in several cancers which may originate there (myeloma, leukemia), or metastasize to the bone marrow (lymphoma).  Management of other non-cancer bone marrow disorders such as anemias may also benefit from automated bone marrow assessment.  Additionally, bone marrow is the site of white blood cell production, and so there is interest in characterizing bone marrow uptake as a biomarker indicative of a positive immune response in patients receiving therapies designed to stimulate their immune system.
 
 *Proposal*
 
