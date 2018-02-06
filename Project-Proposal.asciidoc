@@ -22,7 +22,7 @@ February
 
 Write proposal (February 14)
 
-Visually inspect bone/bone marrow ^18^F-PET image volumes to determine feasibility of segmentation task
+Visually inspect bone/bone marrow ^18^F-PET image volumes to determine feasibility of segmentation task in both normal and diseased marrow
 
 Perform per-patient registration to reference skeleton, extract whole-bone masks from both PET and CT
 
