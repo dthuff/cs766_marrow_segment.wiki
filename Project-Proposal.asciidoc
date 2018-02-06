@@ -19,17 +19,26 @@ To assess the performance of my segmentation tool, I may be able to have an expe
 *Time Table*
 
 February
-Write proposal (February 14)
-Visually inspect bone/bone marrow 18F-PET image volumes to determine feasibility of segmentation task
-Perform per-patient registration to reference skeleton, extract whole-bone masks from both PET and CT
+
+*Write proposal (February 14)
+
+*Visually inspect bone/bone marrow 18F-PET image volumes to determine feasibility of segmentation task
+
+*Perform per-patient registration to reference skeleton, extract whole-bone masks from both PET and CT
 
 March
+
 Experiment with different segmentation methods
+
 Assess impact of disease involvement, skeletal location, other factors on segmentation performance
+
 Prepare mid-point report (April 2)
 
+
 April
+
 Finalize segmentation tool, run segmentation on all patient scans, assess tool performance
+
 Prepare presentation and final report (April 23, May 7)
 
 
