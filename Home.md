@@ -13,6 +13,7 @@ Daniel Huff
 CS 766: Computer Vision, Spring 2018
 
 Dept of Medical Physics
+
 University of Wisconsin-Madison
 
 Contact: dthuff@wisc.edu
