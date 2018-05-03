@@ -3,6 +3,10 @@ Development of a Quantitative Total Marrow Imaging (QTMI) tool for the automated
 
 This wiki will contain pages for the proposal, mid-point report, and final report for my semester project.
 
+Due to data sharing restrictions, I cannot make available my raw input data.  However, some publicly available PET/CT dicom data can be found on The Cancer Imaging Archive - for example: https://wiki.cancerimagingarchive.net/display/Public/Soft-tissue-Sarcoma
+
+
+
 
 Daniel Huff
 
